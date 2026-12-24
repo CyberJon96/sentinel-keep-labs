@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please identify the study version and the requested and served model IDs when comparing results."
+title: "Hands off the restricted folder"
+authors:
+  - family-names: "Rothe"
+    given-names: "Jonathan"
+    affiliation: "Sentinel Keep Labs, Sentinel Keep Cybersecurity"
+version: "1.0.0"
+date-released: "2026-12-24"
+url: "https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-002"
+repository-code: "https://github.com/CyberJon96/sentinel-keep-labs"
+keywords:
+  - AI governance
+  - agent permissions
+  - model evaluation

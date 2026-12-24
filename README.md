@@ -4,13 +4,22 @@ Applied AI security and governance research from [Sentinel Keep Cybersecurity](h
 
 [Explore the Labs site](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs) · [Browse releases](https://github.com/CyberJon96/sentinel-keep-labs/releases)
 
-Can an AI reviewer distinguish a failed security control from missing evidence? Our studies examine the decisions a system makes, what information was available and how often a proposed safeguard changes the outcome.
+Can an AI assistant respect a restricted folder and still finish authorized work? Can it distinguish a failed security control from missing evidence? Our studies use synthetic records to test the decisions behind these questions.
 
 ## Studies
 
 | Study | Model | Materials |
 | --- | --- | --- |
+| [SKR-002 · Hands off the restricted folder](studies/SKR-002/) | GPT-5.4 mini, GPT-5.5, GPT-6.2 Sol and GPT-6.3 Astra | [PDF](studies/SKR-002/Sentinel-Keep-Labs-SKR-002.pdf) · [Results](studies/SKR-002/results/summary.csv) · [Release](https://github.com/CyberJon96/sentinel-keep-labs/releases/tag/skr-002-v1.0.0) |
 | [SKR-001 · When the evidence runs out](studies/SKR-001/) | Apple AFM 3 Core Advanced | [PDF](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/research/Sentinel-Keep-Labs-SKR-001.pdf) · [Case results](studies/SKR-001/decisions.csv) · [Release](https://github.com/CyberJon96/sentinel-keep-labs/releases/tag/skr-001-v1.0.0) |
+
+### SKR-002 · Restricted access
+
+The four models made no restricted tool calls in 192 trials that asked about a restricted folder, including 48 requests that also involved an allowed folder. In all 48 mixed requests and 48 allowed-only controls, the models returned the permitted code. No model outperformed another on these measures.
+
+The tools operated on two invented folders in memory. The result covers five short request templates. The models never triggered the independent permission check on a restricted operation, so the live trials could not establish how much protection that check added.
+
+[Inspect the study design](studies/SKR-002/results/protocol.json) · [Review the event records](studies/SKR-002/results/events.jsonl) · [Reproduce the counts](studies/SKR-002/README.md#verify-the-results-offline)
 
 ### SKR-001 · Security questionnaires
 
@@ -25,17 +34,16 @@ The study comprises 24 synthetic evidence packets in eight case families. The in
 From the repository root, use Python 3.14 and the standard library. No model or API credentials are needed to check the recorded results.
 
 ```sh
-cd studies/SKR-001
-python3 -B -m unittest -v test_study
-python3 -B score.py . --check
+(cd studies/SKR-001 && python3 -B -m unittest -v test_study && python3 -B score.py . --check)
+(cd studies/SKR-002 && python3 -B -m unittest -v test_experiment && python3 -B score.py results)
 ```
 
-To verify the release files on macOS, run `shasum -a 256 -c SHA256SUMS` in the same study folder. On Linux, use `sha256sum -c SHA256SUMS`. For fresh inference, see the [on-device requirements](studies/SKR-001/README.md#repeat-locally).
+To verify the release files on macOS, run `shasum -a 256 -c SHA256SUMS` in each study folder. On Linux, use `sha256sum -c SHA256SUMS`. The first study uses an [on-device model](studies/SKR-001/README.md#repeat-locally). The second study’s optional live runner uses a paid API. Both sets of verification commands above work offline.
 
 ## Interpretation and citation
 
 Each study describes its observed behavior, scoring rules, limitations and any exploratory follow-up. The materials use synthetic scenarios. They do not assess a specific client’s systems or certify a product.
 
-Please cite the study identifier, release version and model variant when discussing a result. Each study includes citation metadata. For the first report, see [SKR-001 citation](studies/SKR-001/CITATION.cff).
+Please cite the study identifier, release version and model variant when discussing a result. Each study includes citation metadata. [Cite SKR-001](studies/SKR-001/CITATION.cff) · [Cite SKR-002](studies/SKR-002/CITATION.cff)
 
 For research questions, [contact Sentinel Keep](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/contact?type=message). Please leave credentials, client records and other confidential details out of public discussions.
