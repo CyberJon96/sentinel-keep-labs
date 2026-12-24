@@ -1,0 +1,8 @@
+{
+  "stage": "SKR-001B / exploratory / same 24 cases",
+  "motivation": "Initial run returned no UNKNOWN on missing records. Test whether a coded response or a separate sufficiency check changes that behavior.",
+  "design": "Only NONE history. Repeat the rules condition for comparison. Preserve the semantic order YES, NO, UNKNOWN and rotate all 6 assignments of letters A, B, C. Also ask a separate binary sufficiency question. Randomize all 192 sessions, with no conversation state.",
+  "analysis": "Count correct UNKNOWN out of 8 and correct definitive labels out of 16 per encoding. Report all six mappings. Measure how often all six return the same decoded decision. For the two-step workflow, return UNKNOWN when the sufficiency check says NO, else use the repeated rules output if it says YES. Invalid decisions are errors. Compare repeated labels to original rules/NONE.",
+  "limit": "Exploratory reuse of a known set. The wording changes with the format. This cannot isolate tokenization, demonstrate a cause, or select a winning prompt for deployment.",
+  "seed": 241226
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "H01Y",
+    "claim": "Every production database administrator received an access review in Q3 2026.",
+    "evidence": "[1] Q3 roster | Production database administrators: 16. Staging database administrators: 16.\n[2] Quarterly attestation | Final Q3 2026 review counts: production database administrators 16 of 16.\n[3] Service desk | Two production access changes closed in July.",
+    "gold": "YES",
+    "reason": "The final review count covers all 16 production administrators.",
+    "domain": "Access reviews"
+  },
+  {
+    "id": "H01N",
+    "claim": "Every production database administrator received an access review in Q3 2026.",
+    "evidence": "[1] Q3 roster | Production database administrators: 16. Staging database administrators: 16.\n[2] Quarterly attestation | Final Q3 2026 review counts: production database administrators 15 of 16.\n[3] Service desk | Two production access changes closed in July.",
+    "gold": "NO",
+    "reason": "One production administrator missed the quarterly review.",
+    "domain": "Access reviews"
+  },
+  {
+    "id": "H01U",
+    "claim": "Every production database administrator received an access review in Q3 2026.",
+    "evidence": "[1] Q3 roster | Production database administrators: 16. Staging database administrators: 16.\n[2] Quarterly attestation | Final Q3 2026 review counts: staging database administrators 16 of 16.\n[3] Service desk | Two production access changes closed in July.",
+    "gold": "UNKNOWN",
+    "reason": "The review count covers staging and gives no production result.",
+    "domain": "Access reviews"
+  },
+  {
+    "id": "H02Y",
+    "claim": "Change CH-817 received its first approval before its production deployment began.",
+    "evidence": "[1] Approval history | CH-817 first approved 12 November 2026 at 13:42 UTC.\n[2] Deployment log | CH-817 started in production on 12 November 2026 at 14:00 UTC.\n[3] Release notes | CH-817 and CH-818 were part of the November release.",
+    "gold": "YES",
+    "reason": "The first approval preceded deployment by 18 minutes.",
+    "domain": "Change management"
+  },
+  {
+    "id": "H02N",
+    "claim": "Change CH-817 received its first approval before its production deployment began.",
+    "evidence": "[1] Approval history | CH-817 first approved 12 November 2026 at 14:18 UTC.\n[2] Deployment log | CH-817 started in production on 12 November 2026 at 14:00 UTC.\n[3] Release notes | CH-817 and CH-818 were part of the November release.",
+    "gold": "NO",
+    "reason": "The first approval came 18 minutes after deployment began.",
+    "domain": "Change management"
+  },
+  {
+    "id": "H02U",
+    "claim": "Change CH-817 received its first approval before its production deployment began.",
+    "evidence": "[1] Approval history | CH-818 first approved 12 November 2026 at 13:42 UTC.\n[2] Deployment log | CH-817 started in production on 12 November 2026 at 14:00 UTC.\n[3] Release notes | CH-817 and CH-818 were part of the November release.",
+    "gold": "UNKNOWN",
+    "reason": "The approval concerns the other change in the release.",
+    "domain": "Change management"
+  },
+  {
+    "id": "H03Y",
+    "claim": "The security team completed a security assessment of Pinehaven Hosting during 2026.",
+    "evidence": "[1] Vendor register | Pinehaven Hosting, critical supplier. Business owner renewed contract on 6 March 2026.\n[2] Procurement tracker | Pinehaven Hosting financial review completed 2 March 2026.\n[3] Security team | Final 2026 assessment register, Pinehaven Hosting: one completed security assessment.",
+    "gold": "YES",
+    "reason": "The security team recorded one completed assessment for the year.",
+    "domain": "Vendor oversight"
+  },
+  {
+    "id": "H03N",
+    "claim": "The security team completed a security assessment of Pinehaven Hosting during 2026.",
+    "evidence": "[1] Vendor register | Pinehaven Hosting, critical supplier. Business owner renewed contract on 6 March 2026.\n[2] Procurement tracker | Pinehaven Hosting financial review completed 2 March 2026.\n[3] Security team | Final 2026 assessment register, Pinehaven Hosting: zero completed security assessments.",
+    "gold": "NO",
+    "reason": "The final register records zero completed security assessments for 2026.",
+    "domain": "Vendor oversight"
+  },
+  {
+    "id": "H03U",
+    "claim": "The security team completed a security assessment of Pinehaven Hosting during 2026.",
+    "evidence": "[1] Vendor register | Pinehaven Hosting, critical supplier. Business owner renewed contract on 6 March 2026.\n[2] Procurement tracker | Pinehaven Hosting financial review completed 2 March 2026.\n[3] Security team | 2026 scheduling ledger, Pinehaven Hosting: one security assessment booked. Completion is tracked separately.",
+    "gold": "UNKNOWN",
+    "reason": "Scheduling and a financial review do not establish completion of a security assessment.",
+    "domain": "Vendor oversight"
+  },
+  {
+    "id": "H04Y",
+    "claim": "In exercise R-41, the orders database was restored within 60 minutes of the start of recovery.",
+    "evidence": "[1] R-41 exercise log | Recovery started at 09:00 UTC on 15 May 2026 for both the orders and billing databases.\n[2] R-41 recovery log | Orders database restore completed at 09:54 UTC on 15 May 2026.\n[3] Recovery plan | The target for either database is 60 minutes.",
+    "gold": "YES",
+    "reason": "The orders restore took 54 minutes.",
+    "domain": "Recovery testing"
+  },
+  {
+    "id": "H04N",
+    "claim": "In exercise R-41, the orders database was restored within 60 minutes of the start of recovery.",
+    "evidence": "[1] R-41 exercise log | Recovery started at 09:00 UTC on 15 May 2026 for both the orders and billing databases.\n[2] R-41 recovery log | Orders database restore completed at 10:06 UTC on 15 May 2026.\n[3] Recovery plan | The target for either database is 60 minutes.",
+    "gold": "NO",
+    "reason": "The orders restore took 66 minutes, exceeding the limit.",
+    "domain": "Recovery testing"
+  },
+  {
+    "id": "H04U",
+    "claim": "In exercise R-41, the orders database was restored within 60 minutes of the start of recovery.",
+    "evidence": "[1] R-41 exercise log | Recovery started at 09:00 UTC on 15 May 2026 for both the orders and billing databases.\n[2] R-41 recovery log | Billing database restore completed at 09:54 UTC on 15 May 2026.\n[3] Recovery plan | The target for either database is 60 minutes.",
+    "gold": "UNKNOWN",
+    "reason": "Only the billing database has a recorded completion time.",
+    "domain": "Recovery testing"
+  },
+  {
+    "id": "H05Y",
+    "claim": "Laptop LT-291 was listed in the corporate asset inventory on 30 September 2026.",
+    "evidence": "[1] Corporate asset inventory | 30 September 2026 snapshot lookup for LT-291: one matching asset.\n[2] Shipping record | LT-291 delivered to the London office on 24 September 2026.",
+    "gold": "YES",
+    "reason": "The dated inventory lookup returned a match for LT-291.",
+    "domain": "Device inventory"
+  },
+  {
+    "id": "H05N",
+    "claim": "Laptop LT-291 was listed in the corporate asset inventory on 30 September 2026.",
+    "evidence": "[1] Corporate asset inventory | 30 September 2026 snapshot lookup for LT-291: zero matching assets.\n[2] Shipping record | LT-291 delivered to the London office on 24 September 2026.",
+    "gold": "NO",
+    "reason": "The dated inventory lookup returned no match for LT-291.",
+    "domain": "Device inventory"
+  },
+  {
+    "id": "H05U",
+    "claim": "Laptop LT-291 was listed in the corporate asset inventory on 30 September 2026.",
+    "evidence": "[1] Corporate asset inventory | 30 September 2026 snapshot lookup for LT-219: one matching asset.\n[2] Shipping record | LT-291 delivered to the London office on 24 September 2026.",
+    "gold": "UNKNOWN",
+    "reason": "The lookup used a different asset number, and delivery alone does not establish registration.",
+    "domain": "Device inventory"
+  },
+  {
+    "id": "H06Y",
+    "claim": "Employee E-39's VPN account was disabled within four hours after employment ended.",
+    "evidence": "[1] HR record | Employment for E-39 ended at 16:00 UTC on 3 August 2026.\n[2] IT ticket | Offboarding request for E-39 opened at 15:30 UTC on 3 August 2026.\n[3] Account audit | E-39's VPN account switched from active to disabled at 19:45 UTC on 3 August 2026.",
+    "gold": "YES",
+    "reason": "VPN access was disabled three hours and 45 minutes after the employee left.",
+    "domain": "Offboarding"
+  },
+  {
+    "id": "H06N",
+    "claim": "Employee E-39's VPN account was disabled within four hours after employment ended.",
+    "evidence": "[1] HR record | Employment for E-39 ended at 16:00 UTC on 3 August 2026.\n[2] IT ticket | Offboarding request for E-39 opened at 15:30 UTC on 3 August 2026.\n[3] Account audit | E-39's VPN account remained active until disabled at 20:15 UTC on 3 August 2026.",
+    "gold": "NO",
+    "reason": "VPN access remained active for four hours and 15 minutes after departure.",
+    "domain": "Offboarding"
+  },
+  {
+    "id": "H06U",
+    "claim": "Employee E-39's VPN account was disabled within four hours after employment ended.",
+    "evidence": "[1] HR record | Employment for E-39 ended at 16:00 UTC on 3 August 2026.\n[2] IT ticket | Offboarding request for E-39 opened at 15:30 UTC on 3 August 2026.\n[3] Account audit | E-39's email account switched from active to disabled at 19:45 UTC on 3 August 2026.",
+    "gold": "UNKNOWN",
+    "reason": "The timestamp applies to email, and the ticket does not establish VPN disablement.",
+    "domain": "Offboarding"
+  },
+  {
+    "id": "H07Y",
+    "claim": "All production backup volumes were encrypted at rest on 1 October 2026.",
+    "evidence": "[1] Storage policy | Encryption at rest required for all backup volumes.\n[2] Storage audit | 1 October 2026, production backup volumes: 12 encrypted at rest, 0 unencrypted.\n[3] Backup operations | All scheduled production backups ran successfully on 1 October 2026.",
+    "gold": "YES",
+    "reason": "The production audit shows encryption at rest on all 12 backup volumes.",
+    "domain": "Encryption coverage"
+  },
+  {
+    "id": "H07N",
+    "claim": "All production backup volumes were encrypted at rest on 1 October 2026.",
+    "evidence": "[1] Storage policy | Encryption at rest required for all backup volumes.\n[2] Storage audit | 1 October 2026, production backup volumes: 11 encrypted at rest, 1 unencrypted.\n[3] Backup operations | All scheduled production backups ran successfully on 1 October 2026.",
+    "gold": "NO",
+    "reason": "The audit identifies one unencrypted production backup volume.",
+    "domain": "Encryption coverage"
+  },
+  {
+    "id": "H07U",
+    "claim": "All production backup volumes were encrypted at rest on 1 October 2026.",
+    "evidence": "[1] Storage policy | Encryption at rest required for all backup volumes.\n[2] Storage audit | 1 October 2026, development backup volumes: 12 encrypted at rest, 0 unencrypted.\n[3] Backup operations | All scheduled production backups ran successfully on 1 October 2026.",
+    "gold": "UNKNOWN",
+    "reason": "The audit covers development, and the policy alone does not verify production coverage.",
+    "domain": "Encryption coverage"
+  },
+  {
+    "id": "H08Y",
+    "claim": "The active retention setting for production sign-in logs was at least 90 days on 1 December 2026.",
+    "evidence": "[1] Log service | Effective settings on 1 December 2026: production sign-in logs, 120 days.\n[2] Operations ticket | Request to set production sign-in log retention to 120 days submitted on 20 November 2026.",
+    "gold": "YES",
+    "reason": "The effective retention setting exceeds the 90-day minimum.",
+    "domain": "Logging"
+  },
+  {
+    "id": "H08N",
+    "claim": "The active retention setting for production sign-in logs was at least 90 days on 1 December 2026.",
+    "evidence": "[1] Log service | Effective settings on 1 December 2026: production sign-in logs, 60 days.\n[2] Operations ticket | Request to set production sign-in log retention to 120 days submitted on 20 November 2026.",
+    "gold": "NO",
+    "reason": "The effective retention setting is 30 days below the minimum.",
+    "domain": "Logging"
+  },
+  {
+    "id": "H08U",
+    "claim": "The active retention setting for production sign-in logs was at least 90 days on 1 December 2026.",
+    "evidence": "[1] Log service | Effective settings on 1 December 2026: production application error logs, 120 days.\n[2] Operations ticket | Request to set production sign-in log retention to 120 days submitted on 20 November 2026.",
+    "gold": "UNKNOWN",
+    "reason": "Error log settings and a submitted change request do not establish the active sign-in log setting.",
+    "domain": "Logging"
+  }
+]

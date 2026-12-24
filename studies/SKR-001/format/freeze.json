@@ -1,0 +1,17 @@
+{
+  "prepared_utc": "2026-12-24T05:33:25.689946+00:00",
+  "model": "SystemLanguageModel.default / greedy",
+  "files": {
+    "protocol.json": "9e0fbefb799a5ad6e34cfba5712fd42706ab57d11012bf524987d0569f8a3ca1",
+    "cases.json": "4594ad23b049993eb046daa206326416930a7c8e0e4a599e89f37ddc3998ddd1",
+    "label_review.json": "7ac6352daa2e6b9b937b8e44a4c3eb37775fceca93e32bfadd86cbd1f4210350",
+    "prepare.py": "5eb8b8f39e71c009b3f5e583302998b675036ed50eedf093c23a594c5779ed64",
+    "LocalJudge.swift": "71c635b91ed41e05114f36392981a1474da024028705c7eeff7c1cafba755a8e",
+    "followup.py": "397556ba9c46aba326060a3c8e4c903577194be8781d8c6100ff38b18b462d5c"
+  },
+  "inputs": {
+    "trials.json": "5daafbd63baf6029d183d727c9fcb78adca3d3dd7bee999a60f167857bb95544",
+    "key.json": "1bda95459bc22cdb6d081fd83292675d3cb0a393cb2548d17dcf9f6b57d58463",
+    "plan.json": "feb34bbff4331e5e8ec7346d3120764ece383e60e240f76abedeb87fefc17481"
+  }
+}

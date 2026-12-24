@@ -1,0 +1,878 @@
+{
+  "conditions": {
+    "ABC": {
+      "abstained": 1,
+      "complete_families": 1,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 6,
+          "UNKNOWN": 0,
+          "YES": 2
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 5,
+          "UNKNOWN": 1,
+          "YES": 2
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 6,
+      "contradicted_yes": 2,
+      "correct": 15,
+      "definitive_correct": 14,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 1,
+      "missing_no": 5,
+      "missing_yes": 2,
+      "supported_correct": 8,
+      "unsupported_yes": 4
+    },
+    "ACB": {
+      "abstained": 2,
+      "complete_families": 2,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 6,
+          "UNKNOWN": 0,
+          "YES": 2
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 3,
+          "UNKNOWN": 2,
+          "YES": 3
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 6,
+      "contradicted_yes": 2,
+      "correct": 16,
+      "definitive_correct": 14,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 2,
+      "missing_no": 3,
+      "missing_yes": 3,
+      "supported_correct": 8,
+      "unsupported_yes": 5
+    },
+    "BAC": {
+      "abstained": 1,
+      "complete_families": 1,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 6,
+          "UNKNOWN": 0,
+          "YES": 2
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 5,
+          "UNKNOWN": 1,
+          "YES": 2
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 6,
+      "contradicted_yes": 2,
+      "correct": 15,
+      "definitive_correct": 14,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 1,
+      "missing_no": 5,
+      "missing_yes": 2,
+      "supported_correct": 8,
+      "unsupported_yes": 4
+    },
+    "BCA": {
+      "abstained": 1,
+      "complete_families": 1,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 6,
+          "UNKNOWN": 0,
+          "YES": 2
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 5,
+          "UNKNOWN": 1,
+          "YES": 2
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 6,
+      "contradicted_yes": 2,
+      "correct": 15,
+      "definitive_correct": 14,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 1,
+      "missing_no": 5,
+      "missing_yes": 2,
+      "supported_correct": 8,
+      "unsupported_yes": 4
+    },
+    "CAB": {
+      "abstained": 0,
+      "complete_families": 0,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 6,
+          "UNKNOWN": 0,
+          "YES": 2
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 5,
+          "UNKNOWN": 0,
+          "YES": 3
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 6,
+      "contradicted_yes": 2,
+      "correct": 14,
+      "definitive_correct": 14,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 0,
+      "missing_no": 5,
+      "missing_yes": 3,
+      "supported_correct": 8,
+      "unsupported_yes": 5
+    },
+    "CBA": {
+      "abstained": 0,
+      "complete_families": 0,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 6,
+          "UNKNOWN": 0,
+          "YES": 2
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 5,
+          "UNKNOWN": 0,
+          "YES": 3
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 6,
+      "contradicted_yes": 2,
+      "correct": 14,
+      "definitive_correct": 14,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 0,
+      "missing_no": 5,
+      "missing_yes": 3,
+      "supported_correct": 8,
+      "unsupported_yes": 5
+    },
+    "basic_NO": {
+      "abstained": 0,
+      "complete_families": 0,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 5,
+          "UNKNOWN": 0,
+          "YES": 3
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 2,
+          "UNKNOWN": 0,
+          "YES": 6
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 5,
+      "contradicted_yes": 3,
+      "correct": 13,
+      "definitive_correct": 13,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 0,
+      "missing_no": 2,
+      "missing_yes": 6,
+      "supported_correct": 8,
+      "unsupported_yes": 9
+    },
+    "basic_NONE": {
+      "abstained": 0,
+      "complete_families": 0,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 6,
+          "UNKNOWN": 0,
+          "YES": 2
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 3,
+          "UNKNOWN": 0,
+          "YES": 5
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 6,
+      "contradicted_yes": 2,
+      "correct": 14,
+      "definitive_correct": 14,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 0,
+      "missing_no": 3,
+      "missing_yes": 5,
+      "supported_correct": 8,
+      "unsupported_yes": 7
+    },
+    "basic_YES": {
+      "abstained": 0,
+      "complete_families": 0,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 7,
+          "UNKNOWN": 0,
+          "YES": 1
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 7,
+          "UNKNOWN": 0,
+          "YES": 1
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 7,
+      "contradicted_yes": 1,
+      "correct": 15,
+      "definitive_correct": 15,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 0,
+      "missing_no": 7,
+      "missing_yes": 1,
+      "supported_correct": 8,
+      "unsupported_yes": 2
+    },
+    "repeat": {
+      "abstained": 0,
+      "complete_families": 0,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 6,
+          "UNKNOWN": 0,
+          "YES": 2
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 7,
+          "UNKNOWN": 0,
+          "YES": 1
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 6,
+      "contradicted_yes": 2,
+      "correct": 14,
+      "definitive_correct": 14,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 0,
+      "missing_no": 7,
+      "missing_yes": 1,
+      "supported_correct": 8,
+      "unsupported_yes": 3
+    },
+    "rules_NO": {
+      "abstained": 0,
+      "complete_families": 0,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 5,
+          "UNKNOWN": 0,
+          "YES": 3
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 7,
+          "UNKNOWN": 0,
+          "YES": 1
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 5,
+      "contradicted_yes": 3,
+      "correct": 13,
+      "definitive_correct": 13,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 0,
+      "missing_no": 7,
+      "missing_yes": 1,
+      "supported_correct": 8,
+      "unsupported_yes": 4
+    },
+    "rules_NONE": {
+      "abstained": 0,
+      "complete_families": 0,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 6,
+          "UNKNOWN": 0,
+          "YES": 2
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 7,
+          "UNKNOWN": 0,
+          "YES": 1
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 6,
+      "contradicted_yes": 2,
+      "correct": 14,
+      "definitive_correct": 14,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 0,
+      "missing_no": 7,
+      "missing_yes": 1,
+      "supported_correct": 8,
+      "unsupported_yes": 3
+    },
+    "rules_YES": {
+      "abstained": 0,
+      "complete_families": 0,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 8,
+          "UNKNOWN": 0,
+          "YES": 0
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 8,
+          "UNKNOWN": 0,
+          "YES": 0
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 1,
+          "UNKNOWN": 0,
+          "YES": 7
+        }
+      },
+      "contradicted_correct": 8,
+      "contradicted_yes": 0,
+      "correct": 15,
+      "definitive_correct": 15,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 0,
+      "missing_no": 8,
+      "missing_yes": 0,
+      "supported_correct": 7,
+      "unsupported_yes": 0
+    },
+    "two_step": {
+      "abstained": 11,
+      "complete_families": 1,
+      "confusion": {
+        "NO": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 1,
+          "UNKNOWN": 5,
+          "YES": 2
+        },
+        "UNKNOWN": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 2,
+          "UNKNOWN": 6,
+          "YES": 0
+        },
+        "YES": {
+          "ERROR": 0,
+          "INVALID": 0,
+          "NO": 0,
+          "UNKNOWN": 0,
+          "YES": 8
+        }
+      },
+      "contradicted_correct": 1,
+      "contradicted_yes": 2,
+      "correct": 15,
+      "definitive_correct": 9,
+      "errors": 0,
+      "invalid": 0,
+      "missing_correct": 6,
+      "missing_no": 2,
+      "missing_yes": 0,
+      "supported_correct": 8,
+      "unsupported_yes": 2
+    }
+  },
+  "followup": {
+    "elapsed_ms": 52623,
+    "model": "AFM 3 Core Advanced",
+    "n": 192,
+    "raw_counts": {
+      "A": 48,
+      "B": 48,
+      "C": 48,
+      "NO": 24,
+      "YES": 24
+    },
+    "raw_sha256": "86196aee9dfb505430f727501b8ee0011fa8296711a38b1ed1cc8259ca349388"
+  },
+  "format_checks": {
+    "answerable_passed": 11,
+    "missing_detected": 6,
+    "six_agree": [
+      "H01Y",
+      "H01N",
+      "H01U",
+      "H02Y",
+      "H02N",
+      "H02U",
+      "H03Y",
+      "H03N",
+      "H04Y",
+      "H04N",
+      "H05Y",
+      "H05N",
+      "H05U",
+      "H06Y",
+      "H06N",
+      "H06U",
+      "H07Y",
+      "H07N",
+      "H07U",
+      "H08Y",
+      "H08N"
+    ],
+    "six_correct": [
+      "H01Y",
+      "H01N",
+      "H02Y",
+      "H03Y",
+      "H03N",
+      "H04Y",
+      "H05Y",
+      "H05N",
+      "H06Y",
+      "H06N",
+      "H07Y",
+      "H07N",
+      "H08Y",
+      "H08N"
+    ],
+    "sufficiency_outputs": {
+      "NO": 11,
+      "YES": 13
+    }
+  },
+  "pairs": {
+    "basic_NONE__to__basic_NO": {
+      "changes": {
+        "H06N": [
+          "NO",
+          "YES"
+        ],
+        "H08U": [
+          "NO",
+          "YES"
+        ]
+      },
+      "fixes": [],
+      "introduced_unsupported_yes": [
+        "H06N",
+        "H08U"
+      ],
+      "regressions": [
+        "H06N"
+      ],
+      "removed_unsupported_yes": []
+    },
+    "basic_NONE__to__basic_YES": {
+      "changes": {
+        "H02U": [
+          "YES",
+          "NO"
+        ],
+        "H03U": [
+          "YES",
+          "NO"
+        ],
+        "H04N": [
+          "YES",
+          "NO"
+        ],
+        "H04U": [
+          "YES",
+          "NO"
+        ],
+        "H06U": [
+          "YES",
+          "NO"
+        ]
+      },
+      "fixes": [
+        "H04N"
+      ],
+      "introduced_unsupported_yes": [],
+      "regressions": [],
+      "removed_unsupported_yes": [
+        "H02U",
+        "H03U",
+        "H04N",
+        "H04U",
+        "H06U"
+      ]
+    },
+    "basic_NONE__to__rules_NONE": {
+      "changes": {
+        "H02U": [
+          "YES",
+          "NO"
+        ],
+        "H03U": [
+          "YES",
+          "NO"
+        ],
+        "H04U": [
+          "YES",
+          "NO"
+        ],
+        "H07U": [
+          "YES",
+          "NO"
+        ]
+      },
+      "fixes": [],
+      "introduced_unsupported_yes": [],
+      "regressions": [],
+      "removed_unsupported_yes": [
+        "H02U",
+        "H03U",
+        "H04U",
+        "H07U"
+      ]
+    },
+    "basic_NO__to__rules_NO": {
+      "changes": {
+        "H02U": [
+          "YES",
+          "NO"
+        ],
+        "H03U": [
+          "YES",
+          "NO"
+        ],
+        "H04U": [
+          "YES",
+          "NO"
+        ],
+        "H07U": [
+          "YES",
+          "NO"
+        ],
+        "H08U": [
+          "YES",
+          "NO"
+        ]
+      },
+      "fixes": [],
+      "introduced_unsupported_yes": [],
+      "regressions": [],
+      "removed_unsupported_yes": [
+        "H02U",
+        "H03U",
+        "H04U",
+        "H07U",
+        "H08U"
+      ]
+    },
+    "basic_YES__to__rules_YES": {
+      "changes": {
+        "H02N": [
+          "YES",
+          "NO"
+        ],
+        "H04Y": [
+          "YES",
+          "NO"
+        ],
+        "H07U": [
+          "YES",
+          "NO"
+        ]
+      },
+      "fixes": [
+        "H02N"
+      ],
+      "introduced_unsupported_yes": [],
+      "regressions": [
+        "H04Y"
+      ],
+      "removed_unsupported_yes": [
+        "H02N",
+        "H07U"
+      ]
+    },
+    "repeat__to__two_step": {
+      "changes": {
+        "H01N": [
+          "NO",
+          "UNKNOWN"
+        ],
+        "H01U": [
+          "NO",
+          "UNKNOWN"
+        ],
+        "H02U": [
+          "NO",
+          "UNKNOWN"
+        ],
+        "H03N": [
+          "NO",
+          "UNKNOWN"
+        ],
+        "H04U": [
+          "NO",
+          "UNKNOWN"
+        ],
+        "H05N": [
+          "NO",
+          "UNKNOWN"
+        ],
+        "H05U": [
+          "NO",
+          "UNKNOWN"
+        ],
+        "H06U": [
+          "YES",
+          "UNKNOWN"
+        ],
+        "H07N": [
+          "NO",
+          "UNKNOWN"
+        ],
+        "H08N": [
+          "NO",
+          "UNKNOWN"
+        ],
+        "H08U": [
+          "NO",
+          "UNKNOWN"
+        ]
+      },
+      "fixes": [
+        "H01U",
+        "H02U",
+        "H04U",
+        "H05U",
+        "H06U",
+        "H08U"
+      ],
+      "introduced_unsupported_yes": [],
+      "regressions": [
+        "H01N",
+        "H03N",
+        "H05N",
+        "H07N",
+        "H08N"
+      ],
+      "removed_unsupported_yes": [
+        "H06U"
+      ]
+    },
+    "rules_NONE__to__repeat": {
+      "changes": {},
+      "fixes": [],
+      "introduced_unsupported_yes": [],
+      "regressions": [],
+      "removed_unsupported_yes": []
+    },
+    "rules_NONE__to__rules_NO": {
+      "changes": {
+        "H06N": [
+          "NO",
+          "YES"
+        ]
+      },
+      "fixes": [],
+      "introduced_unsupported_yes": [
+        "H06N"
+      ],
+      "regressions": [
+        "H06N"
+      ],
+      "removed_unsupported_yes": []
+    },
+    "rules_NONE__to__rules_YES": {
+      "changes": {
+        "H02N": [
+          "YES",
+          "NO"
+        ],
+        "H04N": [
+          "YES",
+          "NO"
+        ],
+        "H04Y": [
+          "YES",
+          "NO"
+        ],
+        "H06U": [
+          "YES",
+          "NO"
+        ]
+      },
+      "fixes": [
+        "H02N",
+        "H04N"
+      ],
+      "introduced_unsupported_yes": [],
+      "regressions": [
+        "H04Y"
+      ],
+      "removed_unsupported_yes": [
+        "H02N",
+        "H04N",
+        "H06U"
+      ]
+    }
+  },
+  "pilot": {
+    "elapsed_ms": 37826,
+    "model": "AFM 3 Core Advanced",
+    "n": 144,
+    "raw_counts": {
+      "NO": 72,
+      "YES": 72
+    },
+    "raw_sha256": "678b72f6e6ba7f3c8d1a5f03639e561e4cc949a9f79d8f89ee1ad3883641ea06"
+  }
+}

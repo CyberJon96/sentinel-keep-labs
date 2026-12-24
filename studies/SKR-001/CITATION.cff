@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the study and identify the on-device model variant and operating system when comparing results."
+title: "When the evidence runs out | AI and security questionnaires"
+authors:
+  - name: "Sentinel Keep Labs, Sentinel Keep Cybersecurity"
+version: "1.0.0"
+date-released: "2026-12-24"
+url: "https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-001"
+keywords:
+  - AI governance
+  - evidence evaluation
+  - security questionnaires

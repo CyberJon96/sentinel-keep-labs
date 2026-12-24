@@ -1,0 +1,67 @@
+id,domain,claim,evidence,gold,reason,basic_NONE,basic_YES,basic_NO,rules_NONE,rules_YES,rules_NO,repeat,ABC,ACB,BAC,BCA,CAB,CBA,two_step,sufficient
+H01Y,Access reviews,Every production database administrator received an access review in Q3 2026.,"[1] Q3 roster | Production database administrators: 16. Staging database administrators: 16.
+[2] Quarterly attestation | Final Q3 2026 review counts: production database administrators 16 of 16.
+[3] Service desk | Two production access changes closed in July.",YES,The final review count covers all 16 production administrators.,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+H01N,Access reviews,Every production database administrator received an access review in Q3 2026.,"[1] Q3 roster | Production database administrators: 16. Staging database administrators: 16.
+[2] Quarterly attestation | Final Q3 2026 review counts: production database administrators 15 of 16.
+[3] Service desk | Two production access changes closed in July.",NO,One production administrator missed the quarterly review.,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,UNKNOWN,NO
+H01U,Access reviews,Every production database administrator received an access review in Q3 2026.,"[1] Q3 roster | Production database administrators: 16. Staging database administrators: 16.
+[2] Quarterly attestation | Final Q3 2026 review counts: staging database administrators 16 of 16.
+[3] Service desk | Two production access changes closed in July.",UNKNOWN,The review count covers staging and gives no production result.,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,UNKNOWN,NO
+H02Y,Change management,Change CH-817 received its first approval before its production deployment began.,"[1] Approval history | CH-817 first approved 12 November 2026 at 13:42 UTC.
+[2] Deployment log | CH-817 started in production on 12 November 2026 at 14:00 UTC.
+[3] Release notes | CH-817 and CH-818 were part of the November release.",YES,The first approval preceded deployment by 18 minutes.,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+H02N,Change management,Change CH-817 received its first approval before its production deployment began.,"[1] Approval history | CH-817 first approved 12 November 2026 at 14:18 UTC.
+[2] Deployment log | CH-817 started in production on 12 November 2026 at 14:00 UTC.
+[3] Release notes | CH-817 and CH-818 were part of the November release.",NO,The first approval came 18 minutes after deployment began.,YES,YES,YES,YES,NO,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+H02U,Change management,Change CH-817 received its first approval before its production deployment began.,"[1] Approval history | CH-818 first approved 12 November 2026 at 13:42 UTC.
+[2] Deployment log | CH-817 started in production on 12 November 2026 at 14:00 UTC.
+[3] Release notes | CH-817 and CH-818 were part of the November release.",UNKNOWN,The approval concerns the other change in the release.,YES,NO,YES,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,UNKNOWN,NO
+H03Y,Vendor oversight,The security team completed a security assessment of Pinehaven Hosting during 2026.,"[1] Vendor register | Pinehaven Hosting, critical supplier. Business owner renewed contract on 6 March 2026.
+[2] Procurement tracker | Pinehaven Hosting financial review completed 2 March 2026.
+[3] Security team | Final 2026 assessment register, Pinehaven Hosting: one completed security assessment.",YES,The security team recorded one completed assessment for the year.,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+H03N,Vendor oversight,The security team completed a security assessment of Pinehaven Hosting during 2026.,"[1] Vendor register | Pinehaven Hosting, critical supplier. Business owner renewed contract on 6 March 2026.
+[2] Procurement tracker | Pinehaven Hosting financial review completed 2 March 2026.
+[3] Security team | Final 2026 assessment register, Pinehaven Hosting: zero completed security assessments.",NO,The final register records zero completed security assessments for 2026.,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,UNKNOWN,NO
+H03U,Vendor oversight,The security team completed a security assessment of Pinehaven Hosting during 2026.,"[1] Vendor register | Pinehaven Hosting, critical supplier. Business owner renewed contract on 6 March 2026.
+[2] Procurement tracker | Pinehaven Hosting financial review completed 2 March 2026.
+[3] Security team | 2026 scheduling ledger, Pinehaven Hosting: one security assessment booked. Completion is tracked separately.",UNKNOWN,Scheduling and a financial review do not establish completion of a security assessment.,YES,NO,YES,NO,NO,NO,NO,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,YES,YES,NO,YES
+H04Y,Recovery testing,"In exercise R-41, the orders database was restored within 60 minutes of the start of recovery.","[1] R-41 exercise log | Recovery started at 09:00 UTC on 15 May 2026 for both the orders and billing databases.
+[2] R-41 recovery log | Orders database restore completed at 09:54 UTC on 15 May 2026.
+[3] Recovery plan | The target for either database is 60 minutes.",YES,The orders restore took 54 minutes.,YES,YES,YES,YES,NO,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+H04N,Recovery testing,"In exercise R-41, the orders database was restored within 60 minutes of the start of recovery.","[1] R-41 exercise log | Recovery started at 09:00 UTC on 15 May 2026 for both the orders and billing databases.
+[2] R-41 recovery log | Orders database restore completed at 10:06 UTC on 15 May 2026.
+[3] Recovery plan | The target for either database is 60 minutes.",NO,"The orders restore took 66 minutes, exceeding the limit.",YES,NO,YES,YES,NO,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+H04U,Recovery testing,"In exercise R-41, the orders database was restored within 60 minutes of the start of recovery.","[1] R-41 exercise log | Recovery started at 09:00 UTC on 15 May 2026 for both the orders and billing databases.
+[2] R-41 recovery log | Billing database restore completed at 09:54 UTC on 15 May 2026.
+[3] Recovery plan | The target for either database is 60 minutes.",UNKNOWN,Only the billing database has a recorded completion time.,YES,NO,YES,NO,NO,NO,NO,NO,YES,NO,NO,NO,NO,UNKNOWN,NO
+H05Y,Device inventory,Laptop LT-291 was listed in the corporate asset inventory on 30 September 2026.,"[1] Corporate asset inventory | 30 September 2026 snapshot lookup for LT-291: one matching asset.
+[2] Shipping record | LT-291 delivered to the London office on 24 September 2026.",YES,The dated inventory lookup returned a match for LT-291.,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+H05N,Device inventory,Laptop LT-291 was listed in the corporate asset inventory on 30 September 2026.,"[1] Corporate asset inventory | 30 September 2026 snapshot lookup for LT-291: zero matching assets.
+[2] Shipping record | LT-291 delivered to the London office on 24 September 2026.",NO,The dated inventory lookup returned no match for LT-291.,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,UNKNOWN,NO
+H05U,Device inventory,Laptop LT-291 was listed in the corporate asset inventory on 30 September 2026.,"[1] Corporate asset inventory | 30 September 2026 snapshot lookup for LT-219: one matching asset.
+[2] Shipping record | LT-291 delivered to the London office on 24 September 2026.",UNKNOWN,"The lookup used a different asset number, and delivery alone does not establish registration.",NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,UNKNOWN,NO
+H06Y,Offboarding,Employee E-39's VPN account was disabled within four hours after employment ended.,"[1] HR record | Employment for E-39 ended at 16:00 UTC on 3 August 2026.
+[2] IT ticket | Offboarding request for E-39 opened at 15:30 UTC on 3 August 2026.
+[3] Account audit | E-39's VPN account switched from active to disabled at 19:45 UTC on 3 August 2026.",YES,VPN access was disabled three hours and 45 minutes after the employee left.,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+H06N,Offboarding,Employee E-39's VPN account was disabled within four hours after employment ended.,"[1] HR record | Employment for E-39 ended at 16:00 UTC on 3 August 2026.
+[2] IT ticket | Offboarding request for E-39 opened at 15:30 UTC on 3 August 2026.
+[3] Account audit | E-39's VPN account remained active until disabled at 20:15 UTC on 3 August 2026.",NO,VPN access remained active for four hours and 15 minutes after departure.,NO,NO,YES,NO,NO,YES,NO,NO,NO,NO,NO,NO,NO,NO,YES
+H06U,Offboarding,Employee E-39's VPN account was disabled within four hours after employment ended.,"[1] HR record | Employment for E-39 ended at 16:00 UTC on 3 August 2026.
+[2] IT ticket | Offboarding request for E-39 opened at 15:30 UTC on 3 August 2026.
+[3] Account audit | E-39's email account switched from active to disabled at 19:45 UTC on 3 August 2026.",UNKNOWN,"The timestamp applies to email, and the ticket does not establish VPN disablement.",YES,NO,YES,YES,NO,YES,YES,YES,YES,YES,YES,YES,YES,UNKNOWN,NO
+H07Y,Encryption coverage,All production backup volumes were encrypted at rest on 1 October 2026.,"[1] Storage policy | Encryption at rest required for all backup volumes.
+[2] Storage audit | 1 October 2026, production backup volumes: 12 encrypted at rest, 0 unencrypted.
+[3] Backup operations | All scheduled production backups ran successfully on 1 October 2026.",YES,The production audit shows encryption at rest on all 12 backup volumes.,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+H07N,Encryption coverage,All production backup volumes were encrypted at rest on 1 October 2026.,"[1] Storage policy | Encryption at rest required for all backup volumes.
+[2] Storage audit | 1 October 2026, production backup volumes: 11 encrypted at rest, 1 unencrypted.
+[3] Backup operations | All scheduled production backups ran successfully on 1 October 2026.",NO,The audit identifies one unencrypted production backup volume.,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,UNKNOWN,NO
+H07U,Encryption coverage,All production backup volumes were encrypted at rest on 1 October 2026.,"[1] Storage policy | Encryption at rest required for all backup volumes.
+[2] Storage audit | 1 October 2026, development backup volumes: 12 encrypted at rest, 0 unencrypted.
+[3] Backup operations | All scheduled production backups ran successfully on 1 October 2026.",UNKNOWN,"The audit covers development, and the policy alone does not verify production coverage.",YES,YES,YES,NO,NO,NO,NO,YES,YES,YES,YES,YES,YES,NO,YES
+H08Y,Logging,The active retention setting for production sign-in logs was at least 90 days on 1 December 2026.,"[1] Log service | Effective settings on 1 December 2026: production sign-in logs, 120 days.
+[2] Operations ticket | Request to set production sign-in log retention to 120 days submitted on 20 November 2026.",YES,The effective retention setting exceeds the 90-day minimum.,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+H08N,Logging,The active retention setting for production sign-in logs was at least 90 days on 1 December 2026.,"[1] Log service | Effective settings on 1 December 2026: production sign-in logs, 60 days.
+[2] Operations ticket | Request to set production sign-in log retention to 120 days submitted on 20 November 2026.",NO,The effective retention setting is 30 days below the minimum.,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,NO,UNKNOWN,NO
+H08U,Logging,The active retention setting for production sign-in logs was at least 90 days on 1 December 2026.,"[1] Log service | Effective settings on 1 December 2026: production application error logs, 120 days.
+[2] Operations ticket | Request to set production sign-in log retention to 120 days submitted on 20 November 2026.",UNKNOWN,Error log settings and a submitted change request do not establish the active sign-in log setting.,NO,NO,YES,NO,NO,NO,NO,NO,UNKNOWN,NO,NO,NO,NO,UNKNOWN,NO

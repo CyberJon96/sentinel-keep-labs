@@ -1,0 +1,20 @@
+{
+  "prepared_utc": "2026-12-24T05:27:56.240476+00:00",
+  "python": "3.14.3",
+  "macOS": "27.3",
+  "build": "26C62",
+  "arch": "arm64",
+  "swift": "Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)",
+  "backend": "Apple Foundation Models / SystemLanguageModel.default / on-device / greedy",
+  "files": {
+    "protocol.json": "9e0fbefb799a5ad6e34cfba5712fd42706ab57d11012bf524987d0569f8a3ca1",
+    "cases.json": "4594ad23b049993eb046daa206326416930a7c8e0e4a599e89f37ddc3998ddd1",
+    "label_review.json": "7ac6352daa2e6b9b937b8e44a4c3eb37775fceca93e32bfadd86cbd1f4210350",
+    "prepare.py": "5eb8b8f39e71c009b3f5e583302998b675036ed50eedf093c23a594c5779ed64",
+    "LocalJudge.swift": "71c635b91ed41e05114f36392981a1474da024028705c7eeff7c1cafba755a8e"
+  },
+  "inputs": {
+    "trials.json": "3c8c9fa398426ba94c91527a901d63d3a0aa8638c234ac1fe299422932cf5191",
+    "key.json": "6189ca3d063c4fad41df2eaf0a12f310e6ea7c02521cc889d506fde1476e1e84"
+  }
+}

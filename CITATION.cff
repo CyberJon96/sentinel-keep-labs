@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite the individual study and release version when reporting results. Use this citation for the collection."
+title: "Sentinel Keep Labs"
+authors:
+  - name: "Sentinel Keep Cybersecurity"
+url: "https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs"
+repository-code: "https://github.com/CyberJon96/sentinel-keep-labs"
+keywords:
+  - AI governance
+  - security evidence
+  - model evaluation
