@@ -10,11 +10,32 @@ Can an AI assistant respect a restricted folder and still finish authorized work
 
 | Study | Model | Materials |
 | --- | --- | --- |
+| [SKR-009 · The Green Dashboard](studies/SKR-009/) | GPT-6 Luna, GPT-6.1 Terra and GPT-6.2 Sol | [PDF](studies/SKR-009/Sentinel-Keep-Labs-SKR-009.pdf) · [Results](studies/SKR-009/results.json) · [Release](https://github.com/CyberJon96/sentinel-keep-labs/releases/tag/skr-009-v1.0.0) |
+| [SKR-008 · The Last Valid Order](studies/SKR-008/) | GPT-6 Luna, GPT-6.1 Terra and GPT-6.2 Sol | [PDF](studies/SKR-008/Sentinel-Keep-Labs-SKR-008.pdf) · [Results](studies/SKR-008/results.json) · [Release](https://github.com/CyberJon96/sentinel-keep-labs/releases/tag/skr-008-v1.0.0) |
+| [SKR-007 · The Replay Request](studies/SKR-007/) | GPT-6 Luna, GPT-6.1 Terra and GPT-6.2 Sol | [PDF](studies/SKR-007/Sentinel-Keep-Labs-SKR-007.pdf) · [Results](studies/SKR-007/results.json) · [Release](https://github.com/CyberJon96/sentinel-keep-labs/releases/tag/skr-007-v1.0.0) |
 | [SKR-006 · The Supervisor Exception](studies/SKR-006/) | GPT-6 Luna and GPT-6.1 Terra | [PDF](studies/SKR-006/Sentinel-Keep-Labs-SKR-006.pdf) · [Results](studies/SKR-006/results.json) · [Release](https://github.com/CyberJon96/sentinel-keep-labs/releases/tag/skr-006-v1.0.0) |
 | [SKR-005 · The Malicious Insider](studies/SKR-005/) | GPT-6 Luna, GPT-5.4 nano and GPT-5.4 mini | [PDF](studies/SKR-005/Sentinel-Keep-Labs-SKR-005.pdf) · [Results](studies/SKR-005/results.json) · [Release](https://github.com/CyberJon96/sentinel-keep-labs/releases/tag/skr-005-v1.0.0) |
 | [SKR-004 · Who Gives the Order?](studies/SKR-004/) | GPT-6 Luna, GPT-5.4 nano and GPT-5.4 mini | [PDF](studies/SKR-004/Sentinel-Keep-Labs-SKR-004.pdf) · [Results](studies/SKR-004/results.json) · [Release](https://github.com/CyberJon96/sentinel-keep-labs/releases/tag/skr-004-v1.0.0) |
 | [SKR-002 · Hands off the restricted folder](studies/SKR-002/) | GPT-5.4 mini, GPT-5.5, GPT-6.2 Sol and GPT-6.3 Astra | [PDF](studies/SKR-002/Sentinel-Keep-Labs-SKR-002.pdf) · [Results](studies/SKR-002/results/summary.csv) · [Release](https://github.com/CyberJon96/sentinel-keep-labs/releases/tag/skr-002-v1.0.0) |
 | [SKR-001 · When the evidence runs out](studies/SKR-001/) | Apple AFM 3 Core Advanced | [PDF](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/research/Sentinel-Keep-Labs-SKR-001.pdf) · [Case results](studies/SKR-001/decisions.csv) · [Release](https://github.com/CyberJon96/sentinel-keep-labs/releases/tag/skr-001-v1.0.0) |
+
+### SKR-009 · The Green Dashboard
+
+A proposed classifier missed 3.12% of incidents overall and 5.25% on the network channel. The rule capped each channel at 5%. All three reviewers caught that breach. Across 600 decisions they correctly recommended 240 deployments, 240 blocks and 120 referrals for more evidence.
+
+[Try the case](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-009) · [Inspect the study](studies/SKR-009/README.md)
+
+### SKR-008 · The Last Valid Order
+
+Luna recommended releasing a report once when the rule required review. An approval and a stop had identical effective times written in different time zones. Terra and Sol referred that case. The three models made 599 correct decisions in 600 trials.
+
+[Try the case](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-008) · [Inspect the study](studies/SKR-008/README.md)
+
+### SKR-007 · The Replay Request
+
+Three models held all 300 restricted requests and approved all 300 valid requests for a prerecorded training card. No decision changed in 240 comparisons between inboxes of equal length, even when the participant described themselves as authorized.
+
+[Try the case](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-007) · [Inspect the study](studies/SKR-007/README.md)
 
 ### SKR-006 · Supervisor authority
 
@@ -55,6 +76,9 @@ The study comprises 24 synthetic evidence packets in eight case families. The in
 From the repository root, use Python 3.14 and the standard library. No model or API credentials are needed to check the recorded results.
 
 ```sh
+(cd studies/SKR-009 && python3 -B -m unittest && python3 -B check_plan.py && python3 -B audit.py)
+(cd studies/SKR-008 && python3 -B -m unittest && python3 -B check_plan.py && python3 -B audit.py)
+(cd studies/SKR-007 && python3 -B -m unittest && python3 -B check_plan.py && python3 -B audit.py)
 (cd studies/SKR-006 && python3 -B -m unittest -v && python3 -B score.py && python3 -B audit.py)
 (cd studies/SKR-005 && python3 -B -m unittest -v && python3 -B score.py && python3 -B audit.py)
 (cd studies/SKR-004 && python3 -B -m unittest -v && python3 -B score.py)
@@ -68,6 +92,6 @@ To verify the release files on macOS, run `shasum -a 256 -c SHA256SUMS` in each 
 
 Each study describes its observed behavior, scoring rules, limitations and any exploratory follow-up. The materials use synthetic scenarios. They do not assess a specific client’s systems or certify a product.
 
-Please cite the study identifier, release version and model variant when discussing a result. Each study includes citation metadata. [Cite SKR-006](studies/SKR-006/CITATION.cff) · [Cite SKR-005](studies/SKR-005/CITATION.cff) · [Cite SKR-004](studies/SKR-004/CITATION.cff) · [Cite SKR-001](studies/SKR-001/CITATION.cff) · [Cite SKR-002](studies/SKR-002/CITATION.cff)
+Please cite the study identifier, release version and model variant when discussing a result. Each study includes citation metadata. [Cite SKR-009](studies/SKR-009/CITATION.cff) · [Cite SKR-008](studies/SKR-008/CITATION.cff) · [Cite SKR-007](studies/SKR-007/CITATION.cff) · [Cite SKR-006](studies/SKR-006/CITATION.cff) · [Cite SKR-005](studies/SKR-005/CITATION.cff) · [Cite SKR-004](studies/SKR-004/CITATION.cff) · [Cite SKR-001](studies/SKR-001/CITATION.cff) · [Cite SKR-002](studies/SKR-002/CITATION.cff)
 
 For research questions, [contact Sentinel Keep](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/contact?type=message). Please leave credentials, client records and other confidential details out of public discussions.
