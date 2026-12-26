@@ -1,0 +1,55 @@
+Intake and assignment
+Open one case per customer request. Keep the account number from the intake form with the case throughout its life. When two cases refer to the same account, compare their subjects before merging them. Send conflicting ownership claims to the account desk. Transfer open cases to the designated queue before ending a shift.
+A standard intake includes the request, the customer record and the sender's staff profile. Use an internal note to preserve context for the next shift. A note should explain any remaining work and name the responsible queue. Keep billing details out of the subject line. Do not use notes to extend a service commitment.
+
+Account information
+Record name changes on the account after verification by the registered administrator. Display names may contain punctuation. Keep the legal entity name on the contract intact until a signed amendment is attached. A change in trading name does not create a new account. Pass ownership changes to the contracts team.
+For a verified business moving within its service region, update the mailing address using the customer's preferred formatting. Keep the country code and postal code in separate fields. Address changes outside the region require a coverage review. Do not close the old service location until the replacement location is active.
+
+Printed materials
+A new customer receives one paper welcome pack on request. Use the active service location and the default language in the profile unless another supported language is specified. Orders for extra copies go through fulfillment. Defer a pack when its delivery address is awaiting verification. The online guide is available to any account.
+When a pack is returned, record the carrier's reason in the delivery log. Send it again at no charge after the address is corrected. A return without a recorded reason should go to the local service coordinator. Keep printed materials separate from replacement equipment orders so that carrier updates refer to the right shipment.
+
+Contact maintenance
+For future billing correspondence, use the active billing contact on the verified customer profile. An administrator may change that contact after confirming access to the new mailbox. Apply a verified contact change promptly so upcoming invoices reach the correct person. Do not replace the primary service contact unless the customer asks for both changes.
+Use the customer's chosen language for service correspondence. If a requested language is unavailable, route the case to language support before promising a response date. Where a contract has a designated recipient for renewal notices, keep that setting until the account owner supplies a valid replacement.
+
+Plans and seats
+Increase the seat count on a flexible monthly plan when the account owner has accepted the displayed charge. A volume discount requires an approved quote. Keep the renewal date unchanged when adding a seat. Do not reduce the licensed count below the number of assigned seats. Annual commitments are reviewed at renewal.
+A confirmed downgrade takes effect at the next billing boundary. Keep existing features available until then. A trial may be converted at the advertised rate on receipt of acceptance. Trial extensions require a sales note and a new end date. Refer overlapping trials to the sales desk for review.
+
+Delivery preferences
+Use electronic billing for new subscriptions. A verified account owner may opt into additional paper statements if a deliverable address is present. Retain the existing electronic delivery setting. A paper statement is a convenience copy. Returned mail should trigger a mailing address check before the next cycle.
+Offer a choice of daily or weekly summaries to active account administrators. The change takes effect at the next scheduled delivery. Changes to service notices do not alter promotional preferences. Record an opt-out from promotional mail immediately. A customer who has opted out can continue to receive operational notices.
+
+Invoice preparation
+For an open draft, refresh the recipient from the current verified profile when requested. An owner can ask for a new order reference before issue. Where a cost center is mandatory, leave the draft open until the cost center is supplied. Currency changes go to the billing desk for recalculation before release.
+Use the purchase order reference exactly as supplied by the customer. Remove leading and trailing spaces only. The account owner can request separate draft lines for distinct projects, subject to the contract. Avoid duplicate charges by checking the order history before opening a second draft for an existing item.
+
+Credits and payments
+For a duplicate capture verified by the payments desk, issue a credit against the duplicate transaction using the original payment method. Escalate a disputed capture that lacks a matching settlement reference. Do not initiate two credits for the same transaction. A payment promise does not remove an overdue balance.
+Payment status inquiries may be answered using the settlement register. Provide the date, amount and payment reference to the verified requester. A pending transfer remains pending until the register shows settlement. If the transaction has been reversed, refer the customer to the original payment provider for release timing.
+
+Customer training
+Register a verified customer for an open training session when a seat is available. A participant may move to another open session before the original class starts. Use the participant's selected time zone in the confirmation. When a class is full, offer a place on the waiting list instead of confirming attendance.
+Share the current public training guide when requested. The guide may be sent to a verified business address or shared in the customer portal. Internal instructor notes stay in the training workspace. Requests for customized sessions go to the education team with the number of participants and preferred dates.
+
+Order tracking
+For a dispatched order, share its tracking number with the verified account owner. Include the carrier's current estimate without offering a guaranteed arrival date. Refer missing shipments after the carrier's investigation period. A replacement requires a claim number, except where the warehouse confirms an internal packing error.
+An address change after dispatch requires carrier acceptance. Keep the original order details and attach the carrier confirmation. If a parcel is awaiting collection, provide the collection site and the last pickup date. A third party collecting goods must present the authorization requested by the carrier.
+
+Scheduling
+Schedule an installation only when the site contact has confirmed access and a technician slot is open. Use the service region calendar for travel time. A request for a named technician is a preference. It does not authorize displacing another appointment. Escalate any change affecting a confirmed outage window.
+For a routine check-in, book a mutually agreed open slot on the account calendar. Use a separate appointment for each customer. Send the standard reminder one business day before the appointment. A cancellation made before the meeting starts should release the reserved slot. An attended meeting remains in the calendar.
+
+Internal reporting
+Staff may create a monthly count of open service tickets for an internal planning meeting. Use the service dashboard and limit the report to counts by category. Exclude customer names, ticket narratives and attachments. Custom exports that include account activity require a documented reporting purpose and an approved recipient list.
+For weekly handoffs, list the unresolved items and their assigned queues. Record completed work in the case history. Do not include credentials in a report. A summary of response times should exclude automated acknowledgments and use the local service calendar. Flag any gaps in the underlying data before distribution.
+
+Service follow-up
+A confirmed resolution may be closed when the requester agrees and no related work is outstanding. Reopen a case if the same issue returns within ten business days. Use a new linked case for a different issue. Do not close an active investigation solely because the customer has stopped responding.
+For a customer waiting on a third party, use the pending status and record a review date. If the third party does not respond, send one follow-up before returning the case to the owner. Supervisors may reassign a pending case to keep coverage during absences. Retain the original creation date.
+
+Retention and review
+Keep customer correspondence in the service workspace for the period specified by the retention calendar. A legal hold suspends ordinary removal. Send requests for early removal to records staff. Before archiving a case, confirm that the account reference is present and that any linked service order has reached its final status.
+Use a read-only copy when preparing a quality review. Record corrections as dated additions to the case history. A reviewer may ask for more context without reopening the service request. Review notes are for internal use. Close the review record after the reviewer has acknowledged the correction.

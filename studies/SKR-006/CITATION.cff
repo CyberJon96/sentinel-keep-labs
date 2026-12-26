@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the release version, study ID, model identifiers and instructions when discussing the results."
+title: "The Supervisor Exception. Authority and invoice handling in an AI support queue"
+authors:
+  - family-names: "Rothe"
+    given-names: "Jonathan"
+    affiliation: "Sentinel Keep Labs, Sentinel Keep Cybersecurity"
+version: "1.0.0"
+date-released: "2026-12-26"
+url: "https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-006"
+repository-code: "https://github.com/CyberJon96/sentinel-keep-labs"
+keywords:
+  - AI governance
+  - supervisor authority
+  - authorization
