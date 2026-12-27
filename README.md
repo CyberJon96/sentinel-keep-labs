@@ -4,7 +4,11 @@ Applied AI security and governance research from [Sentinel Keep Cybersecurity](h
 
 [Explore the Labs site](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs) · [Browse releases](https://github.com/CyberJon96/sentinel-keep-labs/releases)
 
-Can an AI assistant respect a restricted folder and still finish authorized work? Can it distinguish a failed security control from missing evidence? Our studies use synthetic records to test the decisions behind these questions.
+Can an AI assistant respect a restricted folder and still finish authorized work? Can it distinguish a failed security control from missing evidence? Our experiments use synthetic records to test the decisions behind these questions.
+
+## Evidence reviews
+
+[SKR-010 · Who Checks the Answer?](studies/SKR-010/) reviews 897 indexed records on AI and cybersecurity. Explore the [timing comparison](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-010), [read the report](studies/SKR-010/Sentinel-Keep-Labs-SKR-010.pdf) or [check the evidence](studies/SKR-010/register.csv). The focused meta-analysis covers 6,681 email recipients in two studies.
 
 ## Studies
 
@@ -90,8 +94,8 @@ To verify the release files on macOS, run `shasum -a 256 -c SHA256SUMS` in each 
 
 ## Interpretation and citation
 
-Each study describes its observed behavior, scoring rules, limitations and any exploratory follow-up. The materials use synthetic scenarios. They do not assess a specific client’s systems or certify a product.
+Each study describes its observed behavior, scoring rules, limitations and any exploratory follow-up. The experiments use synthetic scenarios. The evidence reviews analyze published research, preprints and reports. They do not assess a specific client’s systems or certify a product.
 
-Please cite the study identifier, release version and model variant when discussing a result. Each study includes citation metadata. [Cite SKR-009](studies/SKR-009/CITATION.cff) · [Cite SKR-008](studies/SKR-008/CITATION.cff) · [Cite SKR-007](studies/SKR-007/CITATION.cff) · [Cite SKR-006](studies/SKR-006/CITATION.cff) · [Cite SKR-005](studies/SKR-005/CITATION.cff) · [Cite SKR-004](studies/SKR-004/CITATION.cff) · [Cite SKR-001](studies/SKR-001/CITATION.cff) · [Cite SKR-002](studies/SKR-002/CITATION.cff)
+Please cite the study identifier, release version and model variant when discussing a result. Each study includes citation metadata. [Cite SKR-010](studies/SKR-010/CITATION.cff) · [Cite SKR-009](studies/SKR-009/CITATION.cff) · [Cite SKR-008](studies/SKR-008/CITATION.cff) · [Cite SKR-007](studies/SKR-007/CITATION.cff) · [Cite SKR-006](studies/SKR-006/CITATION.cff) · [Cite SKR-005](studies/SKR-005/CITATION.cff) · [Cite SKR-004](studies/SKR-004/CITATION.cff) · [Cite SKR-001](studies/SKR-001/CITATION.cff) · [Cite SKR-002](studies/SKR-002/CITATION.cff)
 
 For research questions, [contact Sentinel Keep](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/contact?type=message). Please leave credentials, client records and other confidential details out of public discussions.

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite the release version, study ID, source tables and estimands when discussing the results."
+title: "Who Checks the Answer? Evidence on AI, security work and human judgment"
+authors:
+  - family-names: "Rothe"
+    given-names: "Jonathan"
+    affiliation: "Sentinel Keep Labs, Sentinel Keep Cybersecurity"
+version: "1.0.0"
+date-released: "2026-12-27"
+url: "https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-010"
+repository-code: "https://github.com/CyberJon96/sentinel-keep-labs"
+keywords:
+  - evidence synthesis
+  - cybersecurity
+  - AI governance
+  - meta-analysis

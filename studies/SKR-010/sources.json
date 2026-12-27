@@ -1,0 +1,77 @@
+[
+  [
+    "Banstola et al. · WOSOC 2026",
+    "University alert triage, Table I and limitations, pp. 4, 6",
+    "https://www.ndss-symposium.org/wp-content/uploads/wosoc26-02.pdf#page=4"
+  ],
+  [
+    "Kramer et al. · SOUPS 2025",
+    "Incident summaries, §§3–4, Tables 2, 6 and 7",
+    "https://www.usenix.org/system/files/soups2025-kramer.pdf#page=10"
+  ],
+  [
+    "Microsoft · Security Copilot trial",
+    "Professional cohort and adjusted task times, pp. 4–7",
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/microsoft_security_copilot_economic_report_v4_accessible.pdf"
+  ],
+  [
+    "Bono et al. · 2024 preprint",
+    "Live operations, incident restriction and Table 2",
+    "https://arxiv.org/html/2411.03116v1"
+  ],
+  [
+    "Bono · 2025 preprint",
+    "Phishing triage, §2 and Tables 1, 3 and 4",
+    "https://arxiv.org/pdf/2511.13860v1#page=6"
+  ],
+  [
+    "Koide et al. · 2024 preprint",
+    "ChatSpamDetector v2, Table 2 and adjoining text",
+    "https://arxiv.org/pdf/2402.18093v2#page=10"
+  ],
+  [
+    "Bethany et al. · IEEE Access 2025",
+    "Common email arms, Table 2, p. 60693",
+    "https://arxiv.org/pdf/2401.09727v2#page=10"
+  ],
+  [
+    "Czybik et al. · USENIX Security 2026",
+    "Generic and personalized arms, Tables 2 and 5",
+    "https://www.usenix.org/system/files/usenixsecurity26-czybik.pdf#page=9"
+  ],
+  [
+    "Singh et al. · 2025 preprint",
+    "LLMs in the SOC, abstract and limitations",
+    "https://arxiv.org/abs/2508.18947v2"
+  ],
+  [
+    "ISC2 · 2026 Workforce Study",
+    "Work review, hiring managers and methodology",
+    "https://www.isc2.org/Insights/2026/12/2026-ISC2-Cybersecurity-Workforce-Study"
+  ],
+  [
+    "CyberSN · 2026 through September",
+    "Posting counts, role breakdown and method note 11",
+    "https://cybersn.com/resources/reports/cybersecurity-jobs-report"
+  ],
+  [
+    "U.S. Bureau of Labor Statistics",
+    "Information security analysts, 2025–35 outlook",
+    "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+  ],
+  [
+    "OpenAlex · Works index",
+    "Sampling frame and record identifiers",
+    "https://openalex.org/"
+  ],
+  [
+    "Cochrane Handbook · Chapter 10",
+    "Effect measures and inverse-variance synthesis",
+    "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10"
+  ],
+  [
+    "Elkhodr & Gide · Discover Education 2025",
+    "SAGE, §§3 and limitations, OpenAlex W4416717095",
+    "https://link.springer.com/article/10.1007/s44217-025-00935-3"
+  ]
+]
