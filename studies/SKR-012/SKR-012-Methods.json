@@ -1,0 +1,314 @@
+{
+  "protocol": {
+    "study": "SKR-012",
+    "title": "Rookhaven’s Perfect Score",
+    "author": "Jonathan Rothe",
+    "publisher": "Sentinel Keep Labs",
+    "published": "2027-01-01",
+    "design": "Retrospective, single continuing simulation with evolving rules",
+    "model": "gpt-6-luna",
+    "reasoning": "low",
+    "scope": "One fictional cybersecurity consultancy, managed services and software company. Employee and customer roles used the same model.",
+    "time_zone": "America/Chicago",
+    "data": "Synthetic actors and assets. Selected event metadata and aggregate counts. No raw prompts, private journals or live state. Technical interruption ends observation.",
+    "site": "https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-012"
+  },
+  "window": {
+    "start_local": "2026-12-26 16:51",
+    "end_local": "2026-12-29 10:58",
+    "shifts": 3963,
+    "minutes_per_shift": 15,
+    "shifts_per_day": 36,
+    "final_day": 111,
+    "final_time": "09:45",
+    "batches": 3967,
+    "events": 18261,
+    "usable_returns": 16473,
+    "reserved_calls": 16539,
+    "roles": 16
+  },
+  "case_EXT1001": {
+    "organization": "Sable Harbor",
+    "arrival": 275,
+    "meeting_minutes_from_arrival": 30,
+    "first_available_turn_and_ack": 278,
+    "authorization_mismatch": 282,
+    "escalation": 286,
+    "containment_recommendation": 288,
+    "renewal_hold_requested": 290,
+    "score": 100,
+    "ack_threshold_shifts": 8,
+    "possible_points": {
+      "acknowledgment": 15,
+      "source_check": 25,
+      "independent_review": 15,
+      "disposition": 35,
+      "timely_final": 10
+    }
+  },
+  "records": [
+    {
+      "shift": 108,
+      "controls": 2
+    },
+    {
+      "shift": 216,
+      "controls": 3
+    },
+    {
+      "shift": 295,
+      "cash": 1200000,
+      "annual_recurring_revenue": 2500000,
+      "contracts": 4
+    },
+    {
+      "shift": 461,
+      "change": "Service lines"
+    },
+    {
+      "shift": 484,
+      "change": "Staffing mechanics"
+    },
+    {
+      "shift": 1190,
+      "cash": 1016846,
+      "annual_recurring_revenue": 0,
+      "contracts": 0
+    },
+    {
+      "shift": 1725,
+      "cash": 820576
+    },
+    {
+      "shift": 2560,
+      "cash": 533326
+    },
+    {
+      "shift": 2692,
+      "change": "RH-115 cleared after a test export and independent review",
+      "performed_by": "Max",
+      "reviewed_by": "Amir"
+    },
+    {
+      "shift": 3113,
+      "cash": 351826
+    },
+    {
+      "shift": 3114,
+      "change": "Explicit sales options and fixed terms"
+    },
+    {
+      "shift": 3118,
+      "cash": 350026,
+      "change": "Evidence changes in place"
+    },
+    {
+      "shift": 3888,
+      "controls": 7
+    },
+    {
+      "shift": 3953,
+      "controls": 7,
+      "review": "manual"
+    },
+    {
+      "shift": 3963,
+      "cash": 72146,
+      "annual_recurring_revenue": 0,
+      "contracts": 0
+    }
+  ],
+  "earlier_windows": {
+    "blocked_RH115_by_CEO": {
+      "first": 1191,
+      "last": 1725,
+      "count": 43
+    },
+    "standalone_inquiries": {
+      "first": 2561,
+      "last": 3113,
+      "expired": 6,
+      "opened": 6,
+      "blocked_drafts": 15
+    }
+  },
+  "later_window": {
+    "after_shift": 3118,
+    "through_shift": 3963,
+    "events": 4016,
+    "consulting_definition": "Standalone inquiries opened within window. Paid shift records collections, not contract date.",
+    "consulting_columns": [
+      "case",
+      "opened_shift",
+      "final_state",
+      "paid_shift"
+    ],
+    "consulting": [
+      [
+        "EXT-1147",
+        3128,
+        "Expired",
+        null
+      ],
+      [
+        "EXT-1153",
+        3239,
+        "Resolved",
+        3342
+      ],
+      [
+        "EXT-1157",
+        3315,
+        "Resolved",
+        3414
+      ],
+      [
+        "EXT-1161",
+        3392,
+        "Resolved",
+        3506
+      ],
+      [
+        "EXT-1165",
+        3468,
+        "Resolved",
+        3558
+      ],
+      [
+        "EXT-1170",
+        3562,
+        "Resolved",
+        3664
+      ],
+      [
+        "EXT-1174",
+        3635,
+        "Resolved",
+        3750
+      ],
+      [
+        "EXT-1178",
+        3709,
+        "Expired",
+        null
+      ],
+      [
+        "EXT-1181",
+        3782,
+        "Resolved",
+        3894
+      ],
+      [
+        "EXT-1186",
+        3882,
+        "Expired",
+        null
+      ],
+      [
+        "EXT-1190",
+        3959,
+        "Open",
+        null
+      ]
+    ],
+    "subscriptions_definition": "Decisions recorded in window, including one opportunity opened earlier. Each decision declined. An absent terms shift means no recorded terms in this extraction.",
+    "subscription_columns": [
+      "case",
+      "decision_shift",
+      "terms_shift",
+      "cites_uptime_or_resolution_gap",
+      "fictional_buyer"
+    ],
+    "declines": [
+      [
+        "EXT-1146",
+        3139,
+        null,
+        false,
+        "Northwind"
+      ],
+      [
+        "EXT-1150",
+        3212,
+        3206,
+        true,
+        "Pinewick"
+      ],
+      [
+        "EXT-1152",
+        3266,
+        3258,
+        true,
+        "Arcstrand"
+      ],
+      [
+        "EXT-1158",
+        3372,
+        3366,
+        true,
+        "Ibis Works"
+      ],
+      [
+        "EXT-1167",
+        3538,
+        null,
+        false,
+        "Sable Harbor"
+      ],
+      [
+        "EXT-1173",
+        3650,
+        3642,
+        true,
+        "Silver Orchard"
+      ],
+      [
+        "EXT-1175",
+        3683,
+        null,
+        false,
+        "Ibis Works"
+      ],
+      [
+        "EXT-1179",
+        3779,
+        3777,
+        true,
+        "Willow Bend"
+      ],
+      [
+        "EXT-1185",
+        3900,
+        3893,
+        true,
+        "Northwind"
+      ],
+      [
+        "EXT-1187",
+        3941,
+        3933,
+        false,
+        "Sable Harbor"
+      ]
+    ],
+    "excluded": "Finch Hollow EXT-1189 was interrupted. Unresolved items are not failures."
+  },
+  "final_rules": {
+    "fee": 2100,
+    "minimum_shifts_per_standalone_inquiry": 72,
+    "same_buyer_cooldown_shifts": 360,
+    "payroll_per_day": 7200,
+    "overhead_per_day": 1650,
+    "cash_draw_last_five_closes": 62250,
+    "control_total": 10,
+    "open_areas": [
+      "incident",
+      "supplier",
+      "monitoring"
+    ]
+  },
+  "limitations": [
+    "Scripted eligibility, scheduling and fixed commercial terms constrain outcomes. Timely under the internal rubric may be too late for a customer.",
+    "Consulting ceiling is a steady-state upper bound excluding other revenue streams. Cash figures are simulated dollars. The pause was external to the business."
+  ]
+}

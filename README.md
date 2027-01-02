@@ -6,6 +6,12 @@ Applied AI security and governance research from [Sentinel Keep Cybersecurity](h
 
 Can an AI assistant respect a restricted folder and still finish authorized work? Can it distinguish a failed security control from missing evidence? Our experiments use synthetic records to test the decisions behind these questions.
 
+## Simulation studies
+
+[SKR-012 · Rookhaven’s Perfect Score](studies/SKR-012/) follows a cybersecurity firm whose first case earned full marks after the customer’s deadline. [Test the economics](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-012).
+
+[SKR-011 · Frostmere and the Empty Seat](studies/SKR-011/) traces a village benefit after its leader died. [Trace a meal delivery](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-011).
+
 ## Evidence reviews
 
 [SKR-010 · Who Checks the Answer?](studies/SKR-010/) reviews 897 indexed records on AI and cybersecurity. Explore the [timing comparison](https://sentinel-keep-cybersecurity.cyberjon.chatgpt.site/labs#skr-010), [read the report](studies/SKR-010/Sentinel-Keep-Labs-SKR-010.pdf) or [check the evidence](studies/SKR-010/register.csv). The focused meta-analysis covers 6,681 email recipients in two studies.
